@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+	<channel>
+		<title>Surgical Audio</title>
+		<link>https://github.com/RishivikramN/app-releases/releases</link>
+		<description>Release history for Sparkle updates.</description>
+		<language>en</language>
+
+		<!--
+		  Add a new <item> below for each release (newest first is conventional).
+
+		  1. Upload your notarized .dmg to a GitHub Release and copy its download URL.
+		  2. Run: sign_update /path/to/YourFile.dmg
+		  3. Paste sparkle:edSignature and length from that output.
+		  4. sparkle:version must match CFBundleVersion in the app you ship.
+		  5. sparkle:shortVersionString must match CFBundleShortVersionString.
+		-->
+		<item>
+			<title>0.1</title>
+			<pubDate>Wed, 08 Apr 2026 12:00:00 +0000</pubDate>
+			<sparkle:version>1</sparkle:version>
+			<sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+			<sparkle:minimumSystemVersion>14.6</sparkle:minimumSystemVersion>
+			<enclosure
+				url="https://github.com/RishivikramN/app-releases/releases/download/v0.1.0/SurgicalAudio-.Beta.dmg"
+				length="3240724"
+				type="application/octet-stream"
+				sparkle:edSignature="+Q67MqSN/VCS0zuFJBurMQA4ltNruuRZIjdqHGaodKrHiLvXYtqbGRg64GLdJGRnu2FS8bRJTROLcuOL3K/MDg=="
+			/>
+		</item>
+	</channel>
+</rss>
